@@ -1,0 +1,17 @@
+version: 1
+project:
+  license: CC-BY-NC-ND-4.0
+  open_access: true
+  toc:
+    - file: article.md
+  exports:
+    - format: pdf
+      template: /home/runner/work/6EWgjJtoiW6R/6EWgjJtoiW6R/jdh-typst-template
+      article: article.md
+      output: article.pdf
+      qr_code: ./generated/qr.png
+      fingerprint: ./generated/fingerprint.svg
+      forthcoming: false
+      article_url: https://journalofdigitalhistory.org/en/article/6EWgjJtoiW6R
+      figure_placement: none
+      preprint: false

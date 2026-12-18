@@ -1,0 +1,49 @@
+{
+  "input": {
+    "files": [],
+    "opts": {
+      "execute": false,
+      "executeParallel": 3,
+      "pdf": true,
+      "tex": false,
+      "typst": false,
+      "docx": false,
+      "md": false,
+      "xml": false,
+      "meca": false,
+      "cff": false,
+      "site": false,
+      "html": false,
+      "all": false,
+      "doiBib": false,
+      "watch": false,
+      "force": false,
+      "checkLinks": false,
+      "strict": false,
+      "ci": false,
+      "maxSizeWebp": 1572864,
+      "keepHost": false
+    }
+  },
+  "exports": [
+    {
+      "format": "typst",
+      "template": "/home/runner/work/6EWgjJtoiW6R/6EWgjJtoiW6R/jdh-typst-template",
+      "articles": [
+        {
+          "file": "/home/runner/work/6EWgjJtoiW6R/6EWgjJtoiW6R/_improved/article.md",
+          "level": 0
+        }
+      ],
+      "output": "/home/runner/work/6EWgjJtoiW6R/6EWgjJtoiW6R/_improved/article.pdf",
+      "qr_code": "./generated/qr.png",
+      "fingerprint": "./generated/fingerprint.svg",
+      "forthcoming": false,
+      "article_url": "https://journalofdigitalhistory.org/en/article/6EWgjJtoiW6R",
+      "figure_placement": "none",
+      "preprint": false,
+      "$file": "/home/runner/work/6EWgjJtoiW6R/6EWgjJtoiW6R/_improved/myst.yml",
+      "$project": "/home/runner/work/6EWgjJtoiW6R/6EWgjJtoiW6R/_improved"
+    }
+  ]
+}
