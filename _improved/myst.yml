@@ -1,0 +1,51 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+
+version: 1
+extends:
+  - meta-jdh.yml
+project:
+  id: b52ca0a8-1e5b-40b6-8d09-be64b6a3e3d6
+  open_access: true
+  plugins:
+    - plugins/fix-link-escapes.mjs
+    - plugins/hermeneutics.mjs
+    - plugins/hide-figure-code.mjs
+    - plugins/jdh-dialogue.mjs
+    - plugins/jdh-figures.mjs
+    - plugins/jdh-lists.mjs
+    - plugins/jdh-table.mjs
+    - plugins/narrative-code.mjs
+    - plugins/zenodo-doi-links.mjs
+  toc:
+    - file: article.md
+  numbering:
+    sound:
+      enabled: true
+      template: Sound %s
+    video:
+      enabled: true
+      template: Video %s
+  bibliography:
+    - references.bib
+  title: "Navigating the Radio Archive: Segmentation and analysis of Swedish broadcasting data"
+  keywords:
+    - Radio Studies
+    - Public Service Broadcasting
+    - Audio Analysis
+    - Media History
+  authors:
+    - name: Johan Malmstedt
+      orcid: https://orcid.org/0000-0001-5207-4296
+      affiliations:
+        - institution: Umeå University
+          ror: https://ror.org/05kb8h459
+  github: https://github.com/salaun-marion/6EWgjJtoiW6R
+  doi: 10.1515/jdh-2023-0006
+  social:
+    url: https://journalofdigitalhistory.org/en/article/6EWgjJtoiW6R
+  date: 2025-07-24
+  license: CC-BY-NC-ND-4.0
+  venue:
+    title: Digital tools
+site:
+  template: book-theme
